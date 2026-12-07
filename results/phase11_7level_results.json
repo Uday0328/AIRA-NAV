@@ -1,0 +1,268 @@
+{
+  "hospital": {
+    "DQN": {
+      "trials": 20,
+      "arrival_rate": 0.0,
+      "zero_col_rate": 0.0,
+      "avg_human_col": 0.0,
+      "avg_other_col": 6.3,
+      "avg_near_misses": 150.9,
+      "avg_safety_dist": 0.714,
+      "avg_duration": 35.2,
+      "avg_replans": 10.25,
+      "avg_latency_ms": 3.213
+    },
+    "HYBRID": {
+      "trials": 20,
+      "arrival_rate": 0.1,
+      "zero_col_rate": 0.05,
+      "avg_human_col": 0.8,
+      "avg_other_col": 2.45,
+      "avg_near_misses": 125.0,
+      "avg_safety_dist": 0.72,
+      "avg_duration": 33.95,
+      "avg_replans": 20.65,
+      "avg_latency_ms": 3.578
+    },
+    "LIVE_SURVIVAL": {
+      "trials": 20,
+      "arrival_rate": 0.05,
+      "zero_col_rate": 0.0,
+      "avg_human_col": 0.45,
+      "avg_other_col": 0.3,
+      "avg_near_misses": 89.7,
+      "avg_safety_dist": 0.825,
+      "avg_duration": 34.9,
+      "avg_replans": 8.4,
+      "avg_latency_ms": 3.685
+    }
+  },
+  "college": {
+    "DQN": {
+      "trials": 20,
+      "arrival_rate": 0.0,
+      "zero_col_rate": 0.0,
+      "avg_human_col": 0.05,
+      "avg_other_col": 5.15,
+      "avg_near_misses": 119.7,
+      "avg_safety_dist": 0.939,
+      "avg_duration": 35.2,
+      "avg_replans": 8.5,
+      "avg_latency_ms": 2.645
+    },
+    "HYBRID": {
+      "trials": 20,
+      "arrival_rate": 0.7,
+      "zero_col_rate": 0.0,
+      "avg_human_col": 0.3,
+      "avg_other_col": 2.9,
+      "avg_near_misses": 100.3,
+      "avg_safety_dist": 0.734,
+      "avg_duration": 24.85,
+      "avg_replans": 15.85,
+      "avg_latency_ms": 2.866
+    },
+    "LIVE_SURVIVAL": {
+      "trials": 20,
+      "arrival_rate": 0.6,
+      "zero_col_rate": 0.55,
+      "avg_human_col": 0.15,
+      "avg_other_col": 0.05,
+      "avg_near_misses": 82.1,
+      "avg_safety_dist": 0.893,
+      "avg_duration": 28.35,
+      "avg_replans": 8.2,
+      "avg_latency_ms": 2.854
+    }
+  },
+  "classroom": {
+    "DQN": {
+      "trials": 50,
+      "arrival_rate": 0.0,
+      "zero_col_rate": 0.0,
+      "avg_human_col": 0.1,
+      "avg_other_col": 7.64,
+      "avg_near_misses": 172.9,
+      "avg_safety_dist": 0.601,
+      "avg_duration": 35.2,
+      "avg_replans": 12.22,
+      "avg_latency_ms": 3.142
+    },
+    "HYBRID": {
+      "trials": 50,
+      "arrival_rate": 0.44,
+      "zero_col_rate": 0.12,
+      "avg_human_col": 0.32,
+      "avg_other_col": 4.68,
+      "avg_near_misses": 137.8,
+      "avg_safety_dist": 0.67,
+      "avg_duration": 28.45,
+      "avg_replans": 19.4,
+      "avg_latency_ms": 3.373
+    },
+    "LIVE_SURVIVAL": {
+      "trials": 50,
+      "arrival_rate": 0.32,
+      "zero_col_rate": 0.24,
+      "avg_human_col": 0.4,
+      "avg_other_col": 0.32,
+      "avg_near_misses": 142.9,
+      "avg_safety_dist": 0.692,
+      "avg_duration": 29.44,
+      "avg_replans": 8.86,
+      "avg_latency_ms": 3.379
+    }
+  },
+  "office": {
+    "DQN": {
+      "trials": 20,
+      "arrival_rate": 0.0,
+      "zero_col_rate": 0.0,
+      "avg_human_col": 0.05,
+      "avg_other_col": 9.05,
+      "avg_near_misses": 162.2,
+      "avg_safety_dist": 0.604,
+      "avg_duration": 35.2,
+      "avg_replans": 15.0,
+      "avg_latency_ms": 3.735
+    },
+    "HYBRID": {
+      "trials": 20,
+      "arrival_rate": 0.1,
+      "zero_col_rate": 0.0,
+      "avg_human_col": 0.5,
+      "avg_other_col": 5.3,
+      "avg_near_misses": 141.5,
+      "avg_safety_dist": 0.717,
+      "avg_duration": 34.16,
+      "avg_replans": 21.75,
+      "avg_latency_ms": 3.322
+    },
+    "LIVE_SURVIVAL": {
+      "trials": 20,
+      "arrival_rate": 0.05,
+      "zero_col_rate": 0.05,
+      "avg_human_col": 0.25,
+      "avg_other_col": 0.8,
+      "avg_near_misses": 142.8,
+      "avg_safety_dist": 0.723,
+      "avg_duration": 34.46,
+      "avg_replans": 9.35,
+      "avg_latency_ms": 2.82
+    }
+  },
+  "supermarket": {
+    "DQN": {
+      "trials": 20,
+      "arrival_rate": 0.0,
+      "zero_col_rate": 0.0,
+      "avg_human_col": 0.0,
+      "avg_other_col": 5.8,
+      "avg_near_misses": 101.0,
+      "avg_safety_dist": 0.996,
+      "avg_duration": 35.2,
+      "avg_replans": 8.8,
+      "avg_latency_ms": 1.523
+    },
+    "HYBRID": {
+      "trials": 20,
+      "arrival_rate": 0.95,
+      "zero_col_rate": 0.7,
+      "avg_human_col": 0.05,
+      "avg_other_col": 0.35,
+      "avg_near_misses": 22.0,
+      "avg_safety_dist": 0.915,
+      "avg_duration": 11.58,
+      "avg_replans": 6.1,
+      "avg_latency_ms": 1.57
+    },
+    "LIVE_SURVIVAL": {
+      "trials": 20,
+      "arrival_rate": 0.9,
+      "zero_col_rate": 0.75,
+      "avg_human_col": 0.0,
+      "avg_other_col": 0.2,
+      "avg_near_misses": 35.8,
+      "avg_safety_dist": 0.941,
+      "avg_duration": 16.33,
+      "avg_replans": 5.8,
+      "avg_latency_ms": 1.62
+    }
+  },
+  "warehouse": {
+    "DQN": {
+      "trials": 50,
+      "arrival_rate": 0.0,
+      "zero_col_rate": 0.0,
+      "avg_human_col": 0.3,
+      "avg_other_col": 4.98,
+      "avg_near_misses": 111.5,
+      "avg_safety_dist": 0.855,
+      "avg_duration": 35.2,
+      "avg_replans": 9.44,
+      "avg_latency_ms": 84.288
+    },
+    "HYBRID": {
+      "trials": 50,
+      "arrival_rate": 0.36,
+      "zero_col_rate": 0.02,
+      "avg_human_col": 0.26,
+      "avg_other_col": 5.52,
+      "avg_near_misses": 139.8,
+      "avg_safety_dist": 0.835,
+      "avg_duration": 33.04,
+      "avg_replans": 20.62,
+      "avg_latency_ms": 2.698
+    },
+    "LIVE_SURVIVAL": {
+      "trials": 50,
+      "arrival_rate": 0.16,
+      "zero_col_rate": 0.14,
+      "avg_human_col": 0.18,
+      "avg_other_col": 0.6,
+      "avg_near_misses": 120.4,
+      "avg_safety_dist": 0.855,
+      "avg_duration": 34.44,
+      "avg_replans": 8.46,
+      "avg_latency_ms": 2.508
+    }
+  },
+  "smart_home": {
+    "DQN": {
+      "trials": 50,
+      "arrival_rate": 0.0,
+      "zero_col_rate": 0.0,
+      "avg_human_col": 2.54,
+      "avg_other_col": 3.0,
+      "avg_near_misses": 171.4,
+      "avg_safety_dist": 0.673,
+      "avg_duration": 35.2,
+      "avg_replans": 9.76,
+      "avg_latency_ms": 6.14
+    },
+    "HYBRID": {
+      "trials": 50,
+      "arrival_rate": 0.0,
+      "zero_col_rate": 0.0,
+      "avg_human_col": 2.02,
+      "avg_other_col": 2.02,
+      "avg_near_misses": 142.0,
+      "avg_safety_dist": 0.776,
+      "avg_duration": 35.2,
+      "avg_replans": 21.48,
+      "avg_latency_ms": 5.416
+    },
+    "LIVE_SURVIVAL": {
+      "trials": 50,
+      "arrival_rate": 0.0,
+      "zero_col_rate": 0.0,
+      "avg_human_col": 2.66,
+      "avg_other_col": 0.24,
+      "avg_near_misses": 164.8,
+      "avg_safety_dist": 0.708,
+      "avg_duration": 35.2,
+      "avg_replans": 13.8,
+      "avg_latency_ms": 4.939
+    }
+  }
+}

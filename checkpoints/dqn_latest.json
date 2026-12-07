@@ -1,0 +1,18 @@
+{
+  "checkpoint": "dqn_latest.pt",
+  "epsilon": 0.05,
+  "train_steps": 35369,
+  "episodes": 180,
+  "episode": 180,
+  "env": "supermarket",
+  "destination": "Aisle 2",
+  "stage": 2,
+  "stage_name": "Stage 2: Dynamic Obstacles",
+  "steps": 163,
+  "reward": -93.237,
+  "reached_goal": true,
+  "collisions": 1,
+  "near_misses": 29,
+  "rolling_success_rate": 0.45,
+  "inference_ms": 0.591
+}

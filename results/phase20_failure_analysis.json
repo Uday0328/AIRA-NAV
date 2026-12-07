@@ -1,0 +1,15 @@
+{
+  "smart_home_shield_reasons": {
+    "DYNAMIC_SPEED_LIMIT": 1005,
+    "SAFE_PROCEED": 334,
+    "REAR_CLEARANCE_UNSAFE": 3,
+    "PREDICTIVE_STEER_AVOID": 301,
+    "HUMAN_OR_OBSTACLE_HOLD": 357
+  },
+  "nightmare_hospital_shield_reasons": {
+    "DYNAMIC_SPEED_LIMIT": 1467,
+    "SAFE_PROCEED": 175,
+    "REAR_CLEARANCE_UNSAFE": 1,
+    "PREDICTIVE_STEER_AVOID": 357
+  }
+}

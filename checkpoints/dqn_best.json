@@ -1,0 +1,18 @@
+{
+  "checkpoint": "dqn_best.pt",
+  "epsilon": 0.1986,
+  "train_steps": 16906,
+  "episodes": 89,
+  "episode": 89,
+  "env": "supermarket",
+  "destination": "Aisle 2",
+  "stage": 1,
+  "stage_name": "Stage 1: Medium Multi-Room",
+  "steps": 144,
+  "reward": 152.211,
+  "reached_goal": true,
+  "collisions": 0,
+  "near_misses": 0,
+  "rolling_success_rate": 1.0,
+  "inference_ms": 0.72
+}

@@ -1,0 +1,77 @@
+{
+  "trials_per_mode": 100,
+  "challenges": [
+    "hospital_emergency",
+    "college_campus",
+    "classroom_live",
+    "warehouse_live"
+  ],
+  "summaries": [
+    {
+      "nav_mode": "DQN",
+      "trials": 100,
+      "completion_rate": 0.0,
+      "safe_completion_rate": 0.0,
+      "outcomes": {
+        "Safe Mission Completed": 0,
+        "Mission Completed With Collision": 0,
+        "Mission Failed": 4,
+        "Mission Timed Out": 96
+      },
+      "avg_collisions": 5.48,
+      "avg_human_collisions": 0.2,
+      "avg_near_misses": 132.25,
+      "avg_safety_distance": 0.759,
+      "avg_route_efficiency": 0.0,
+      "avg_completion_time_sec": 33.6,
+      "avg_recoveries": 5.9,
+      "avg_unnecessary_stops": 0.01,
+      "avg_replans": 9.7,
+      "avg_decision_latency_ms": 1.497
+    },
+    {
+      "nav_mode": "HYBRID",
+      "trials": 100,
+      "completion_rate": 0.39,
+      "safe_completion_rate": 0.05,
+      "outcomes": {
+        "Safe Mission Completed": 5,
+        "Mission Completed With Collision": 34,
+        "Mission Failed": 5,
+        "Mission Timed Out": 56
+      },
+      "avg_collisions": 3.92,
+      "avg_human_collisions": 0.42,
+      "avg_near_misses": 118.11,
+      "avg_safety_distance": 0.754,
+      "avg_route_efficiency": 0.337,
+      "avg_completion_time_sec": 29.14,
+      "avg_recoveries": 3.77,
+      "avg_unnecessary_stops": 0.0,
+      "avg_replans": 18.39,
+      "avg_decision_latency_ms": 1.672
+    },
+    {
+      "nav_mode": "LIVE_SURVIVAL",
+      "trials": 100,
+      "completion_rate": 0.53,
+      "safe_completion_rate": 0.36,
+      "outcomes": {
+        "Safe Mission Completed": 36,
+        "Mission Completed With Collision": 17,
+        "Mission Failed": 1,
+        "Mission Timed Out": 46
+      },
+      "avg_collisions": 0.93,
+      "avg_human_collisions": 0.28,
+      "avg_near_misses": 107.8,
+      "avg_safety_distance": 0.781,
+      "avg_route_efficiency": 0.485,
+      "avg_completion_time_sec": 28.06,
+      "avg_recoveries": 1.63,
+      "avg_unnecessary_stops": 0.0,
+      "avg_replans": 11.29,
+      "avg_decision_latency_ms": 2.064
+    }
+  ]
+}

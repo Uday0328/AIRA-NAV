@@ -1,0 +1,48 @@
+{
+  "env": "hospital",
+  "seeds": [
+    101,
+    102,
+    103,
+    104,
+    105
+  ],
+  "survival": [
+    {
+      "difficulty": "NORMAL",
+      "episodes": 5,
+      "success_rate": 0.0,
+      "avg_collisions": 26.0,
+      "avg_near_misses": 41.6,
+      "avg_recoveries": 0.2,
+      "avg_sim_time_sec": 30.4
+    },
+    {
+      "difficulty": "HARD",
+      "episodes": 5,
+      "success_rate": 0.0,
+      "avg_collisions": 5.8,
+      "avg_near_misses": 33.2,
+      "avg_recoveries": 0.6,
+      "avg_sim_time_sec": 30.4
+    },
+    {
+      "difficulty": "EXTREME",
+      "episodes": 5,
+      "success_rate": 0.0,
+      "avg_collisions": 68.6,
+      "avg_near_misses": 78.0,
+      "avg_recoveries": 1.2,
+      "avg_sim_time_sec": 30.4
+    },
+    {
+      "difficulty": "NIGHTMARE",
+      "episodes": 5,
+      "success_rate": 0.0,
+      "avg_collisions": 38.6,
+      "avg_near_misses": 61.2,
+      "avg_recoveries": 3.0,
+      "avg_sim_time_sec": 30.4
+    }
+  ]
+}

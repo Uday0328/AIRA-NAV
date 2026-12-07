@@ -1,0 +1,1079 @@
+{
+  "total_collisions_logged": 205,
+  "total_near_misses_logged": 3657,
+  "collisions_by_type": {
+    "static": 89,
+    "dynamic": 86,
+    "human": 30
+  },
+  "collisions_by_controller": {
+    "PLANNER_ASSIST": 42,
+    "RECOVERY": 141,
+    "PREDICTIVE_YIELD": 8,
+    "DQN": 14
+  },
+  "collisions_by_shield": {
+    "DYNAMIC_SPEED_LIMIT": 173,
+    "HUMAN_OR_OBSTACLE_HOLD": 24,
+    "SAFE_PROCEED": 4,
+    "PREDICTIVE_STEER_AVOID": 4
+  },
+  "near_misses_by_type": {
+    "human": 3265,
+    "obstacle": 392
+  },
+  "sample_collisions": [
+    {
+      "event_type": "COLLISION",
+      "env": "classroom",
+      "difficulty": "NORMAL",
+      "seed": 19161,
+      "sim_time": 6.4,
+      "obstacle_type": "static",
+      "is_human": false,
+      "robot_speed": 0.135,
+      "obstacle_distance": 0.372,
+      "ttc": 3.0,
+      "min_clearance": 0.372,
+      "active_controller": "PLANNER_ASSIST",
+      "recovery_state": "NONE",
+      "shield_decision": "DYNAMIC_SPEED_LIMIT",
+      "location": [
+        -4.73,
+        1.47
+      ],
+      "waypoint": "Teacher Podium"
+    },
+    {
+      "event_type": "COLLISION",
+      "env": "classroom",
+      "difficulty": "NORMAL",
+      "seed": 19161,
+      "sim_time": 6.96,
+      "obstacle_type": "static",
+      "is_human": false,
+      "robot_speed": 0.091,
+      "obstacle_distance": 0.36,
+      "ttc": 99.0,
+      "min_clearance": 0.36,
+      "active_controller": "RECOVERY(COLLISION_LOCK:REVERSE_TURN)",
+      "recovery_state": "REVERSE",
+      "shield_decision": "DYNAMIC_SPEED_LIMIT",
+      "location": [
+        -4.58,
+        1.34
+      ],
+      "waypoint": "Teacher Podium"
+    },
+    {
+      "event_type": "COLLISION",
+      "env": "classroom",
+      "difficulty": "NORMAL",
+      "seed": 19161,
+      "sim_time": 10.72,
+      "obstacle_type": "static",
+      "is_human": false,
+      "robot_speed": 0.098,
+      "obstacle_distance": 0.342,
+      "ttc": 99.0,
+      "min_clearance": 0.342,
+      "active_controller": "PLANNER_ASSIST",
+      "recovery_state": "NONE",
+      "shield_decision": "DYNAMIC_SPEED_LIMIT",
+      "location": [
+        -3.07,
+        -1.71
+      ],
+      "waypoint": "Teacher Podium"
+    },
+    {
+      "event_type": "COLLISION",
+      "env": "office",
+      "difficulty": "NORMAL",
+      "seed": 19191,
+      "sim_time": 21.76,
+      "obstacle_type": "static",
+      "is_human": false,
+      "robot_speed": 0.135,
+      "obstacle_distance": 0.344,
+      "ttc": 99.0,
+      "min_clearance": 0.344,
+      "active_controller": "PLANNER_ASSIST",
+      "recovery_state": "NONE",
+      "shield_decision": "DYNAMIC_SPEED_LIMIT",
+      "location": [
+        5.66,
+        2.64
+      ],
+      "waypoint": "Meeting Room B"
+    },
+    {
+      "event_type": "COLLISION",
+      "env": "office",
+      "difficulty": "NORMAL",
+      "seed": 19192,
+      "sim_time": 6.24,
+      "obstacle_type": "static",
+      "is_human": false,
+      "robot_speed": 0.126,
+      "obstacle_distance": 0.368,
+      "ttc": 99.0,
+      "min_clearance": 0.368,
+      "active_controller": "PLANNER_ASSIST",
+      "recovery_state": "NONE",
+      "shield_decision": "DYNAMIC_SPEED_LIMIT",
+      "location": [
+        -6.13,
+        -1.11
+      ],
+      "waypoint": "Meeting Room B"
+    },
+    {
+      "event_type": "COLLISION",
+      "env": "office",
+      "difficulty": "NORMAL",
+      "seed": 19192,
+      "sim_time": 16.8,
+      "obstacle_type": "static",
+      "is_human": false,
+      "robot_speed": 0.135,
+      "obstacle_distance": 0.384,
+      "ttc": 99.0,
+      "min_clearance": 0.384,
+      "active_controller": "PLANNER_ASSIST",
+      "recovery_state": "NONE",
+      "shield_decision": "DYNAMIC_SPEED_LIMIT",
+      "location": [
+        4.29,
+        2.58
+      ],
+      "waypoint": "Meeting Room B"
+    },
+    {
+      "event_type": "COLLISION",
+      "env": "office",
+      "difficulty": "NORMAL",
+      "seed": 19192,
+      "sim_time": 18.96,
+      "obstacle_type": "static",
+      "is_human": false,
+      "robot_speed": 0.044,
+      "obstacle_distance": 0.385,
+      "ttc": 99.0,
+      "min_clearance": 0.385,
+      "active_controller": "PLANNER_ASSIST",
+      "recovery_state": "NONE",
+      "shield_decision": "DYNAMIC_SPEED_LIMIT",
+      "location": [
+        5.76,
+        2.47
+      ],
+      "waypoint": "Meeting Room B"
+    },
+    {
+      "event_type": "COLLISION",
+      "env": "warehouse",
+      "difficulty": "NORMAL",
+      "seed": 19250,
+      "sim_time": 13.6,
+      "obstacle_type": "dynamic",
+      "is_human": false,
+      "robot_speed": 0.0,
+      "obstacle_distance": 0.339,
+      "ttc": 0.0,
+      "min_clearance": 0.339,
+      "active_controller": "PREDICTIVE_YIELD",
+      "recovery_state": "NONE",
+      "shield_decision": "HUMAN_OR_OBSTACLE_HOLD",
+      "location": [
+        -1.72,
+        3.03
+      ],
+      "waypoint": "Loading Bay"
+    },
+    {
+      "event_type": "COLLISION",
+      "env": "warehouse",
+      "difficulty": "NORMAL",
+      "seed": 19250,
+      "sim_time": 14.16,
+      "obstacle_type": "dynamic",
+      "is_human": false,
+      "robot_speed": 0.0,
+      "obstacle_distance": 0.308,
+      "ttc": 0.0,
+      "min_clearance": 0.308,
+      "active_controller": "RECOVERY(COLLISION_LOCK:REVERSE_TURN)",
+      "recovery_state": "REVERSE",
+      "shield_decision": "HUMAN_OR_OBSTACLE_HOLD",
+      "location": [
+        -1.9,
+        3.4
+      ],
+      "waypoint": "Loading Bay"
+    },
+    {
+      "event_type": "COLLISION",
+      "env": "smart_home",
+      "difficulty": "NORMAL",
+      "seed": 19280,
+      "sim_time": 35.68,
+      "obstacle_type": "static",
+      "is_human": false,
+      "robot_speed": 0.135,
+      "obstacle_distance": 0.371,
+      "ttc": 99.0,
+      "min_clearance": 0.371,
+      "active_controller": "PLANNER_ASSIST",
+      "recovery_state": "NONE",
+      "shield_decision": "DYNAMIC_SPEED_LIMIT",
+      "location": [
+        5.82,
+        -4.51
+      ],
+      "waypoint": "Bedroom"
+    },
+    {
+      "event_type": "COLLISION",
+      "env": "smart_home",
+      "difficulty": "NORMAL",
+      "seed": 19280,
+      "sim_time": 60.16,
+      "obstacle_type": "static",
+      "is_human": false,
+      "robot_speed": 0.135,
+      "obstacle_distance": 0.366,
+      "ttc": 3.0,
+      "min_clearance": 0.366,
+      "active_controller": "PLANNER_ASSIST",
+      "recovery_state": "NONE",
+      "shield_decision": "DYNAMIC_SPEED_LIMIT",
+      "location": [
+        -0.26,
+        1.48
+      ],
+      "waypoint": "Bedroom"
+    },
+    {
+      "event_type": "COLLISION",
+      "env": "smart_home",
+      "difficulty": "NORMAL",
+      "seed": 19280,
+      "sim_time": 76.0,
+      "obstacle_type": "static",
+      "is_human": false,
+      "robot_speed": 0.098,
+      "obstacle_distance": 0.342,
+      "ttc": 99.0,
+      "min_clearance": 0.342,
+      "active_controller": "PLANNER_ASSIST",
+      "recovery_state": "NONE",
+      "shield_decision": "DYNAMIC_SPEED_LIMIT",
+      "location": [
+        -0.09,
+        1.46
+      ],
+      "waypoint": "Home Study"
+    },
+    {
+      "event_type": "COLLISION",
+      "env": "smart_home",
+      "difficulty": "NORMAL",
+      "seed": 19281,
+      "sim_time": 22.88,
+      "obstacle_type": "static",
+      "is_human": false,
+      "robot_speed": 0.135,
+      "obstacle_distance": 0.365,
+      "ttc": 99.0,
+      "min_clearance": 0.365,
+      "active_controller": "PLANNER_ASSIST",
+      "recovery_state": "NONE",
+      "shield_decision": "DYNAMIC_SPEED_LIMIT",
+      "location": [
+        5.75,
+        -4.41
+      ],
+      "waypoint": "Bedroom"
+    },
+    {
+      "event_type": "COLLISION",
+      "env": "smart_home",
+      "difficulty": "NORMAL",
+      "seed": 19281,
+      "sim_time": 26.56,
+      "obstacle_type": "static",
+      "is_human": false,
+      "robot_speed": 0.106,
+      "obstacle_distance": 0.363,
+      "ttc": 99.0,
+      "min_clearance": 0.363,
+      "active_controller": "DQN",
+      "recovery_state": "NONE",
+      "shield_decision": "DYNAMIC_SPEED_LIMIT",
+      "location": [
+        2.88,
+        -1.65
+      ],
+      "waypoint": "Bedroom"
+    },
+    {
+      "event_type": "COLLISION",
+      "env": "smart_home",
+      "difficulty": "NORMAL",
+      "seed": 19281,
+      "sim_time": 48.88,
+      "obstacle_type": "static",
+      "is_human": false,
+      "robot_speed": 0.098,
+      "obstacle_distance": 0.36,
+      "ttc": 2.96,
+      "min_clearance": 0.36,
+      "active_controller": "DQN",
+      "recovery_state": "NONE",
+      "shield_decision": "DYNAMIC_SPEED_LIMIT",
+      "location": [
+        -0.45,
+        1.7
+      ],
+      "waypoint": "Home Study"
+    },
+    {
+      "event_type": "COLLISION",
+      "env": "hospital",
+      "difficulty": "HARD",
+      "seed": 19102,
+      "sim_time": 18.16,
+      "obstacle_type": "static",
+      "is_human": false,
+      "robot_speed": 0.098,
+      "obstacle_distance": 0.359,
+      "ttc": 0.0,
+      "min_clearance": 0.359,
+      "active_controller": "RECOVERY(DEAD_END:REVERSE_TURN)",
+      "recovery_state": "TURN",
+      "shield_decision": "DYNAMIC_SPEED_LIMIT",
+      "location": [
+        -0.79,
+        -0.99
+      ],
+      "waypoint": "ICU"
+    },
+    {
+      "event_type": "COLLISION",
+      "env": "hospital",
+      "difficulty": "HARD",
+      "seed": 19102,
+      "sim_time": 18.72,
+      "obstacle_type": "static",
+      "is_human": false,
+      "robot_speed": 0.049,
+      "obstacle_distance": 0.345,
+      "ttc": 99.0,
+      "min_clearance": 0.345,
+      "active_controller": "RECOVERY(DEAD_END:REVERSE_TURN)",
+      "recovery_state": "TURN",
+      "shield_decision": "DYNAMIC_SPEED_LIMIT",
+      "location": [
+        -0.61,
+        -0.99
+      ],
+      "waypoint": "ICU"
+    },
+    {
+      "event_type": "COLLISION",
+      "env": "office",
+      "difficulty": "HARD",
+      "seed": 19190,
+      "sim_time": 28.8,
+      "obstacle_type": "static",
+      "is_human": false,
+      "robot_speed": 0.084,
+      "obstacle_distance": 0.374,
+      "ttc": 1.4,
+      "min_clearance": 0.374,
+      "active_controller": "RECOVERY(BRAKE_LOCK:SAFE_TURN)",
+      "recovery_state": "TURN",
+      "shield_decision": "DYNAMIC_SPEED_LIMIT",
+      "location": [
+        5.67,
+        2.63
+      ],
+      "waypoint": "Meeting Room B"
+    },
+    {
+      "event_type": "COLLISION",
+      "env": "office",
+      "difficulty": "HARD",
+      "seed": 19190,
+      "sim_time": 29.36,
+      "obstacle_type": "static",
+      "is_human": false,
+      "robot_speed": 0.049,
+      "obstacle_distance": 0.365,
+      "ttc": 3.0,
+      "min_clearance": 0.365,
+      "active_controller": "RECOVERY(BRAKE_LOCK:SAFE_TURN)",
+      "recovery_state": "TURN",
+      "shield_decision": "DYNAMIC_SPEED_LIMIT",
+      "location": [
+        5.67,
+        2.61
+      ],
+      "waypoint": "Meeting Room B"
+    },
+    {
+      "event_type": "COLLISION",
+      "env": "office",
+      "difficulty": "HARD",
+      "seed": 19191,
+      "sim_time": 2.48,
+      "obstacle_type": "static",
+      "is_human": false,
+      "robot_speed": 0.098,
+      "obstacle_distance": 0.35,
+      "ttc": 1.75,
+      "min_clearance": 0.35,
+      "active_controller": "PLANNER_ASSIST",
+      "recovery_state": "NONE",
+      "shield_decision": "DYNAMIC_SPEED_LIMIT",
+      "location": [
+        -9.73,
+        -2.1
+      ],
+      "waypoint": "Meeting Room B"
+    },
+    {
+      "event_type": "COLLISION",
+      "env": "warehouse",
+      "difficulty": "HARD",
+      "seed": 19251,
+      "sim_time": 22.16,
+      "obstacle_type": "dynamic",
+      "is_human": false,
+      "robot_speed": 0.0,
+      "obstacle_distance": 0.33,
+      "ttc": 0.23,
+      "min_clearance": 0.33,
+      "active_controller": "PLANNER_ASSIST",
+      "recovery_state": "NONE",
+      "shield_decision": "HUMAN_OR_OBSTACLE_HOLD",
+      "location": [
+        -0.09,
+        3.71
+      ],
+      "waypoint": "Loading Bay"
+    },
+    {
+      "event_type": "COLLISION",
+      "env": "warehouse",
+      "difficulty": "HARD",
+      "seed": 19252,
+      "sim_time": 27.6,
+      "obstacle_type": "dynamic",
+      "is_human": false,
+      "robot_speed": 0.044,
+      "obstacle_distance": 0.326,
+      "ttc": 0.29,
+      "min_clearance": 0.326,
+      "active_controller": "PLANNER_ASSIST",
+      "recovery_state": "NONE",
+      "shield_decision": "HUMAN_OR_OBSTACLE_HOLD",
+      "location": [
+        -0.52,
+        4.16
+      ],
+      "waypoint": "Loading Bay"
+    },
+    {
+      "event_type": "COLLISION",
+      "env": "smart_home",
+      "difficulty": "HARD",
+      "seed": 19281,
+      "sim_time": 62.96,
+      "obstacle_type": "static",
+      "is_human": false,
+      "robot_speed": 0.084,
+      "obstacle_distance": 0.417,
+      "ttc": 99.0,
+      "min_clearance": 0.417,
+      "active_controller": "RECOVERY(BRAKE_LOCK:SAFE_TURN)",
+      "recovery_state": "TURN",
+      "shield_decision": "DYNAMIC_SPEED_LIMIT",
+      "location": [
+        0.39,
+        1.58
+      ],
+      "waypoint": "Bedroom"
+    },
+    {
+      "event_type": "COLLISION",
+      "env": "smart_home",
+      "difficulty": "HARD",
+      "seed": 19281,
+      "sim_time": 63.52,
+      "obstacle_type": "static",
+      "is_human": false,
+      "robot_speed": 0.049,
+      "obstacle_distance": 0.356,
+      "ttc": 2.51,
+      "min_clearance": 0.356,
+      "active_controller": "RECOVERY(BRAKE_LOCK:SAFE_TURN)",
+      "recovery_state": "TURN",
+      "shield_decision": "DYNAMIC_SPEED_LIMIT",
+      "location": [
+        0.31,
+        1.51
+      ],
+      "waypoint": "Bedroom"
+    },
+    {
+      "event_type": "COLLISION",
+      "env": "smart_home",
+      "difficulty": "HARD",
+      "seed": 19281,
+      "sim_time": 65.6,
+      "obstacle_type": "static",
+      "is_human": false,
+      "robot_speed": 0.042,
+      "obstacle_distance": 0.356,
+      "ttc": 0.82,
+      "min_clearance": 0.356,
+      "active_controller": "PLANNER_ASSIST",
+      "recovery_state": "NONE",
+      "shield_decision": "DYNAMIC_SPEED_LIMIT",
+      "location": [
+        0.27,
+        1.49
+      ],
+      "waypoint": "Bedroom"
+    }
+  ],
+  "sample_near_misses": [
+    {
+      "event_type": "NEAR_MISS",
+      "env": "hospital",
+      "difficulty": "NORMAL",
+      "seed": 19100,
+      "sim_time": 3.84,
+      "obstacle_type": "human",
+      "is_human": true,
+      "robot_speed": 0.65,
+      "obstacle_distance": 1.006,
+      "ttc": 99.0,
+      "min_clearance": 1.006,
+      "active_controller": "PLANNER_ASSIST",
+      "recovery_state": "NONE",
+      "shield_decision": "DYNAMIC_SPEED_LIMIT",
+      "location": [
+        -8.62,
+        -0.35
+      ],
+      "waypoint": "ICU"
+    },
+    {
+      "event_type": "NEAR_MISS",
+      "env": "hospital",
+      "difficulty": "NORMAL",
+      "seed": 19100,
+      "sim_time": 4.4,
+      "obstacle_type": "human",
+      "is_human": true,
+      "robot_speed": 0.65,
+      "obstacle_distance": 0.982,
+      "ttc": 1.78,
+      "min_clearance": 0.982,
+      "active_controller": "PLANNER_ASSIST",
+      "recovery_state": "NONE",
+      "shield_decision": "DYNAMIC_SPEED_LIMIT",
+      "location": [
+        -8.29,
+        -0.49
+      ],
+      "waypoint": "ICU"
+    },
+    {
+      "event_type": "NEAR_MISS",
+      "env": "hospital",
+      "difficulty": "NORMAL",
+      "seed": 19100,
+      "sim_time": 4.96,
+      "obstacle_type": "human",
+      "is_human": true,
+      "robot_speed": 0.65,
+      "obstacle_distance": 0.981,
+      "ttc": 99.0,
+      "min_clearance": 0.981,
+      "active_controller": "PLANNER_ASSIST",
+      "recovery_state": "NONE",
+      "shield_decision": "DYNAMIC_SPEED_LIMIT",
+      "location": [
+        -7.95,
+        -0.63
+      ],
+      "waypoint": "ICU"
+    },
+    {
+      "event_type": "NEAR_MISS",
+      "env": "hospital",
+      "difficulty": "NORMAL",
+      "seed": 19100,
+      "sim_time": 5.52,
+      "obstacle_type": "human",
+      "is_human": true,
+      "robot_speed": 0.65,
+      "obstacle_distance": 0.947,
+      "ttc": 99.0,
+      "min_clearance": 0.947,
+      "active_controller": "PLANNER_ASSIST",
+      "recovery_state": "NONE",
+      "shield_decision": "DYNAMIC_SPEED_LIMIT",
+      "location": [
+        -7.61,
+        -0.78
+      ],
+      "waypoint": "ICU"
+    },
+    {
+      "event_type": "NEAR_MISS",
+      "env": "hospital",
+      "difficulty": "NORMAL",
+      "seed": 19100,
+      "sim_time": 6.08,
+      "obstacle_type": "human",
+      "is_human": true,
+      "robot_speed": 0.65,
+      "obstacle_distance": 0.974,
+      "ttc": 99.0,
+      "min_clearance": 0.974,
+      "active_controller": "DQN",
+      "recovery_state": "NONE",
+      "shield_decision": "DYNAMIC_SPEED_LIMIT",
+      "location": [
+        -7.28,
+        -0.92
+      ],
+      "waypoint": "ICU"
+    },
+    {
+      "event_type": "NEAR_MISS",
+      "env": "hospital",
+      "difficulty": "NORMAL",
+      "seed": 19100,
+      "sim_time": 6.64,
+      "obstacle_type": "human",
+      "is_human": true,
+      "robot_speed": 0.65,
+      "obstacle_distance": 1.004,
+      "ttc": 99.0,
+      "min_clearance": 1.004,
+      "active_controller": "PLANNER_ASSIST",
+      "recovery_state": "NONE",
+      "shield_decision": "DYNAMIC_SPEED_LIMIT",
+      "location": [
+        -6.95,
+        -1.06
+      ],
+      "waypoint": "ICU"
+    },
+    {
+      "event_type": "NEAR_MISS",
+      "env": "hospital",
+      "difficulty": "NORMAL",
+      "seed": 19100,
+      "sim_time": 13.52,
+      "obstacle_type": "human",
+      "is_human": true,
+      "robot_speed": 0.65,
+      "obstacle_distance": 1.05,
+      "ttc": 1.82,
+      "min_clearance": 1.05,
+      "active_controller": "PLANNER_ASSIST",
+      "recovery_state": "NONE",
+      "shield_decision": "DYNAMIC_SPEED_LIMIT",
+      "location": [
+        -2.5,
+        -2.32
+      ],
+      "waypoint": "ICU"
+    },
+    {
+      "event_type": "NEAR_MISS",
+      "env": "hospital",
+      "difficulty": "NORMAL",
+      "seed": 19100,
+      "sim_time": 19.28,
+      "obstacle_type": "obstacle",
+      "is_human": false,
+      "robot_speed": 0.65,
+      "obstacle_distance": 0.721,
+      "ttc": 0.72,
+      "min_clearance": 0.721,
+      "active_controller": "DQN",
+      "recovery_state": "NONE",
+      "shield_decision": "DYNAMIC_SPEED_LIMIT",
+      "location": [
+        2.62,
+        -2.74
+      ],
+      "waypoint": "ICU"
+    },
+    {
+      "event_type": "NEAR_MISS",
+      "env": "hospital",
+      "difficulty": "NORMAL",
+      "seed": 19100,
+      "sim_time": 20.08,
+      "obstacle_type": "human",
+      "is_human": true,
+      "robot_speed": 0.65,
+      "obstacle_distance": 0.764,
+      "ttc": 0.93,
+      "min_clearance": 0.764,
+      "active_controller": "DQN",
+      "recovery_state": "NONE",
+      "shield_decision": "DYNAMIC_SPEED_LIMIT",
+      "location": [
+        3.14,
+        -2.7
+      ],
+      "waypoint": "ICU"
+    },
+    {
+      "event_type": "NEAR_MISS",
+      "env": "hospital",
+      "difficulty": "NORMAL",
+      "seed": 19100,
+      "sim_time": 20.64,
+      "obstacle_type": "human",
+      "is_human": true,
+      "robot_speed": 0.0,
+      "obstacle_distance": 0.636,
+      "ttc": 0.0,
+      "min_clearance": 0.636,
+      "active_controller": "PREDICTIVE_YIELD",
+      "recovery_state": "NONE",
+      "shield_decision": "DYNAMIC_SPEED_LIMIT",
+      "location": [
+        3.44,
+        -2.76
+      ],
+      "waypoint": "ICU"
+    },
+    {
+      "event_type": "NEAR_MISS",
+      "env": "hospital",
+      "difficulty": "NORMAL",
+      "seed": 19100,
+      "sim_time": 21.2,
+      "obstacle_type": "human",
+      "is_human": true,
+      "robot_speed": 0.65,
+      "obstacle_distance": 0.653,
+      "ttc": 0.0,
+      "min_clearance": 0.653,
+      "active_controller": "DQN",
+      "recovery_state": "NONE",
+      "shield_decision": "SAFE_PROCEED",
+      "location": [
+        3.62,
+        -2.82
+      ],
+      "waypoint": "ICU"
+    },
+    {
+      "event_type": "NEAR_MISS",
+      "env": "hospital",
+      "difficulty": "NORMAL",
+      "seed": 19100,
+      "sim_time": 21.76,
+      "obstacle_type": "human",
+      "is_human": true,
+      "robot_speed": 0.65,
+      "obstacle_distance": 0.479,
+      "ttc": 99.0,
+      "min_clearance": 0.479,
+      "active_controller": "PLANNER_ASSIST",
+      "recovery_state": "NONE",
+      "shield_decision": "DYNAMIC_SPEED_LIMIT",
+      "location": [
+        3.93,
+        -3.01
+      ],
+      "waypoint": "ICU"
+    },
+    {
+      "event_type": "NEAR_MISS",
+      "env": "hospital",
+      "difficulty": "NORMAL",
+      "seed": 19100,
+      "sim_time": 22.32,
+      "obstacle_type": "human",
+      "is_human": true,
+      "robot_speed": 0.65,
+      "obstacle_distance": 0.365,
+      "ttc": 99.0,
+      "min_clearance": 0.365,
+      "active_controller": "DQN",
+      "recovery_state": "NONE",
+      "shield_decision": "DYNAMIC_SPEED_LIMIT",
+      "location": [
+        4.28,
+        -3.1
+      ],
+      "waypoint": "ICU"
+    },
+    {
+      "event_type": "NEAR_MISS",
+      "env": "hospital",
+      "difficulty": "NORMAL",
+      "seed": 19100,
+      "sim_time": 22.88,
+      "obstacle_type": "obstacle",
+      "is_human": false,
+      "robot_speed": 0.87,
+      "obstacle_distance": 0.471,
+      "ttc": 99.0,
+      "min_clearance": 0.471,
+      "active_controller": "DQN",
+      "recovery_state": "NONE",
+      "shield_decision": "DYNAMIC_SPEED_LIMIT",
+      "location": [
+        4.66,
+        -3.03
+      ],
+      "waypoint": "ICU"
+    },
+    {
+      "event_type": "NEAR_MISS",
+      "env": "hospital",
+      "difficulty": "NORMAL",
+      "seed": 19101,
+      "sim_time": 3.28,
+      "obstacle_type": "human",
+      "is_human": true,
+      "robot_speed": 0.65,
+      "obstacle_distance": 1.039,
+      "ttc": 1.67,
+      "min_clearance": 1.039,
+      "active_controller": "DQN",
+      "recovery_state": "NONE",
+      "shield_decision": "DYNAMIC_SPEED_LIMIT",
+      "location": [
+        -9.17,
+        -0.15
+      ],
+      "waypoint": "ICU"
+    },
+    {
+      "event_type": "NEAR_MISS",
+      "env": "hospital",
+      "difficulty": "NORMAL",
+      "seed": 19101,
+      "sim_time": 3.84,
+      "obstacle_type": "human",
+      "is_human": true,
+      "robot_speed": 0.65,
+      "obstacle_distance": 0.952,
+      "ttc": 99.0,
+      "min_clearance": 0.952,
+      "active_controller": "DQN",
+      "recovery_state": "NONE",
+      "shield_decision": "DYNAMIC_SPEED_LIMIT",
+      "location": [
+        -8.83,
+        -0.28
+      ],
+      "waypoint": "ICU"
+    },
+    {
+      "event_type": "NEAR_MISS",
+      "env": "hospital",
+      "difficulty": "NORMAL",
+      "seed": 19101,
+      "sim_time": 4.4,
+      "obstacle_type": "human",
+      "is_human": true,
+      "robot_speed": 0.65,
+      "obstacle_distance": 0.97,
+      "ttc": 2.53,
+      "min_clearance": 0.97,
+      "active_controller": "PLANNER_ASSIST",
+      "recovery_state": "NONE",
+      "shield_decision": "DYNAMIC_SPEED_LIMIT",
+      "location": [
+        -8.47,
+        -0.34
+      ],
+      "waypoint": "ICU"
+    },
+    {
+      "event_type": "NEAR_MISS",
+      "env": "hospital",
+      "difficulty": "NORMAL",
+      "seed": 19101,
+      "sim_time": 4.96,
+      "obstacle_type": "human",
+      "is_human": true,
+      "robot_speed": 0.65,
+      "obstacle_distance": 0.94,
+      "ttc": 3.0,
+      "min_clearance": 0.94,
+      "active_controller": "DQN",
+      "recovery_state": "NONE",
+      "shield_decision": "DYNAMIC_SPEED_LIMIT",
+      "location": [
+        -8.12,
+        -0.43
+      ],
+      "waypoint": "ICU"
+    },
+    {
+      "event_type": "NEAR_MISS",
+      "env": "hospital",
+      "difficulty": "NORMAL",
+      "seed": 19101,
+      "sim_time": 5.52,
+      "obstacle_type": "human",
+      "is_human": true,
+      "robot_speed": 0.65,
+      "obstacle_distance": 0.939,
+      "ttc": 99.0,
+      "min_clearance": 0.939,
+      "active_controller": "DQN",
+      "recovery_state": "NONE",
+      "shield_decision": "DYNAMIC_SPEED_LIMIT",
+      "location": [
+        -7.76,
+        -0.52
+      ],
+      "waypoint": "ICU"
+    },
+    {
+      "event_type": "NEAR_MISS",
+      "env": "hospital",
+      "difficulty": "NORMAL",
+      "seed": 19101,
+      "sim_time": 6.08,
+      "obstacle_type": "human",
+      "is_human": true,
+      "robot_speed": 0.65,
+      "obstacle_distance": 0.952,
+      "ttc": 99.0,
+      "min_clearance": 0.952,
+      "active_controller": "DQN",
+      "recovery_state": "NONE",
+      "shield_decision": "DYNAMIC_SPEED_LIMIT",
+      "location": [
+        -7.41,
+        -0.57
+      ],
+      "waypoint": "ICU"
+    },
+    {
+      "event_type": "NEAR_MISS",
+      "env": "hospital",
+      "difficulty": "NORMAL",
+      "seed": 19101,
+      "sim_time": 6.64,
+      "obstacle_type": "human",
+      "is_human": true,
+      "robot_speed": 0.65,
+      "obstacle_distance": 0.94,
+      "ttc": 3.0,
+      "min_clearance": 0.94,
+      "active_controller": "DQN",
+      "recovery_state": "NONE",
+      "shield_decision": "DYNAMIC_SPEED_LIMIT",
+      "location": [
+        -7.05,
+        -0.62
+      ],
+      "waypoint": "ICU"
+    },
+    {
+      "event_type": "NEAR_MISS",
+      "env": "hospital",
+      "difficulty": "NORMAL",
+      "seed": 19101,
+      "sim_time": 7.2,
+      "obstacle_type": "human",
+      "is_human": true,
+      "robot_speed": 0.65,
+      "obstacle_distance": 0.918,
+      "ttc": 3.0,
+      "min_clearance": 0.918,
+      "active_controller": "DQN",
+      "recovery_state": "NONE",
+      "shield_decision": "DYNAMIC_SPEED_LIMIT",
+      "location": [
+        -6.7,
+        -0.72
+      ],
+      "waypoint": "ICU"
+    },
+    {
+      "event_type": "NEAR_MISS",
+      "env": "hospital",
+      "difficulty": "NORMAL",
+      "seed": 19101,
+      "sim_time": 7.76,
+      "obstacle_type": "human",
+      "is_human": true,
+      "robot_speed": 0.65,
+      "obstacle_distance": 0.935,
+      "ttc": 99.0,
+      "min_clearance": 0.935,
+      "active_controller": "PLANNER_ASSIST",
+      "recovery_state": "NONE",
+      "shield_decision": "DYNAMIC_SPEED_LIMIT",
+      "location": [
+        -6.35,
+        -0.81
+      ],
+      "waypoint": "ICU"
+    },
+    {
+      "event_type": "NEAR_MISS",
+      "env": "hospital",
+      "difficulty": "NORMAL",
+      "seed": 19101,
+      "sim_time": 8.32,
+      "obstacle_type": "human",
+      "is_human": true,
+      "robot_speed": 0.65,
+      "obstacle_distance": 0.897,
+      "ttc": 2.0,
+      "min_clearance": 0.897,
+      "active_controller": "PLANNER_ASSIST",
+      "recovery_state": "NONE",
+      "shield_decision": "DYNAMIC_SPEED_LIMIT",
+      "location": [
+        -6.02,
+        -0.96
+      ],
+      "waypoint": "ICU"
+    },
+    {
+      "event_type": "NEAR_MISS",
+      "env": "hospital",
+      "difficulty": "NORMAL",
+      "seed": 19101,
+      "sim_time": 8.88,
+      "obstacle_type": "human",
+      "is_human": true,
+      "robot_speed": 0.65,
+      "obstacle_distance": 0.808,
+      "ttc": 3.0,
+      "min_clearance": 0.808,
+      "active_controller": "DQN",
+      "recovery_state": "NONE",
+      "shield_decision": "DYNAMIC_SPEED_LIMIT",
+      "location": [
+        -5.8,
+        -1.24
+      ],
+      "waypoint": "ICU"
+    }
+  ]
+}

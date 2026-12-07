@@ -1,0 +1,22 @@
+{
+  "sh_hard_n15_total_recs": 187,
+  "shield_blocked_during_rec": 23,
+  "rec_col_by_obs_type": {
+    "static": 38,
+    "human": 2,
+    "dynamic": 5
+  },
+  "rec_col_by_maneuver": {
+    "REVERSE_TURN": 20,
+    "SAFE_TURN": 9,
+    "GAP_ESCAPE": 11,
+    "BACKTRACK": 5
+  },
+  "rec_col_by_trigger": {
+    "DEAD_END": 23,
+    "BRAKE_LOCK": 11,
+    "COLLISION_LOCK": 7,
+    "STAGNATION": 2,
+    "": 2
+  }
+}

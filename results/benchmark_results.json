@@ -1,0 +1,473 @@
+{
+  "trials_per_mode": 10,
+  "envs": [
+    "hospital",
+    "college",
+    "warehouse",
+    "extreme_maze"
+  ],
+  "summaries": [
+    {
+      "nav_mode": "DQN",
+      "trials": 10,
+      "success_rate": {
+        "mean": 0.7,
+        "std": 0.483,
+        "ci95": 0.299,
+        "median": 1.0,
+        "p95": 1.0,
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "steps": {
+        "mean": 283.1,
+        "std": 112.207,
+        "ci95": 69.546,
+        "median": 273.5,
+        "p95": 420.0,
+        "p99": 420.0,
+        "max": 420.0
+      },
+      "collision_events": {
+        "mean": 3.3,
+        "std": 3.433,
+        "ci95": 2.128,
+        "median": 3.0,
+        "p95": 9.0,
+        "p99": 9.0,
+        "max": 9.0
+      },
+      "collision_severity_frames": {
+        "mean": 9.9,
+        "std": 11.893,
+        "ci95": 7.371,
+        "median": 7.0,
+        "p95": 30.5,
+        "p99": 34.1,
+        "max": 35.0
+      },
+      "path_length": {
+        "mean": 20.442,
+        "std": 5.671,
+        "ci95": 3.515,
+        "median": 20.395,
+        "p95": 26.722,
+        "p99": 27.068,
+        "max": 27.155
+      },
+      "sim_time_sec": {
+        "mean": 22.648,
+        "std": 8.977,
+        "ci95": 5.564,
+        "median": 21.88,
+        "p95": 33.6,
+        "p99": 33.6,
+        "max": 33.6
+      },
+      "replans": {
+        "mean": 4.2,
+        "std": 3.853,
+        "ci95": 2.388,
+        "median": 2.5,
+        "p95": 10.55,
+        "p99": 10.91,
+        "max": 11.0
+      },
+      "recoveries": {
+        "mean": 3.2,
+        "std": 3.853,
+        "ci95": 2.388,
+        "median": 1.5,
+        "p95": 9.55,
+        "p99": 9.91,
+        "max": 10.0
+      },
+      "recovery_success_rate": 0.5,
+      "path_efficiency": {
+        "mean": 0.512,
+        "std": 0.404,
+        "ci95": 0.25,
+        "median": 0.536,
+        "p95": 0.955,
+        "p99": 0.961,
+        "max": 0.963
+      },
+      "inference_ms": {
+        "mean": 0.404,
+        "std": 0.092,
+        "ci95": 0.057,
+        "median": 0.36,
+        "p95": 0.576,
+        "p99": 0.578,
+        "max": 0.579
+      },
+      "step_latency_ms": {
+        "mean": 2.577,
+        "median": 2.479,
+        "p95": 4.115,
+        "p99": 41.337,
+        "max": 73.384
+      },
+      "planner_intervention": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 0.0
+      },
+      "memory_mb": 347.2
+    },
+    {
+      "nav_mode": "ASTAR",
+      "trials": 10,
+      "success_rate": {
+        "mean": 0.8,
+        "std": 0.422,
+        "ci95": 0.261,
+        "median": 1.0,
+        "p95": 1.0,
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "steps": {
+        "mean": 211.0,
+        "std": 146.197,
+        "ci95": 90.614,
+        "median": 165.0,
+        "p95": 420.0,
+        "p99": 420.0,
+        "max": 420.0
+      },
+      "collision_events": {
+        "mean": 2.2,
+        "std": 5.308,
+        "ci95": 3.29,
+        "median": 0.0,
+        "p95": 10.7,
+        "p99": 15.74,
+        "max": 17.0
+      },
+      "collision_severity_frames": {
+        "mean": 4.7,
+        "std": 9.334,
+        "ci95": 5.785,
+        "median": 0.0,
+        "p95": 20.45,
+        "p99": 27.29,
+        "max": 29.0
+      },
+      "path_length": {
+        "mean": 16.567,
+        "std": 11.665,
+        "ci95": 7.23,
+        "median": 13.41,
+        "p95": 35.109,
+        "p99": 40.69,
+        "max": 42.085
+      },
+      "sim_time_sec": {
+        "mean": 16.88,
+        "std": 11.696,
+        "ci95": 7.249,
+        "median": 13.2,
+        "p95": 33.6,
+        "p99": 33.6,
+        "max": 33.6
+      },
+      "replans": {
+        "mean": 9.2,
+        "std": 7.406,
+        "ci95": 4.59,
+        "median": 6.5,
+        "p95": 20.4,
+        "p99": 23.28,
+        "max": 24.0
+      },
+      "recoveries": {
+        "mean": 2.0,
+        "std": 3.091,
+        "ci95": 1.916,
+        "median": 1.0,
+        "p95": 7.3,
+        "p99": 9.46,
+        "max": 10.0
+      },
+      "recovery_success_rate": 0.667,
+      "path_efficiency": {
+        "mean": 0.731,
+        "std": 0.394,
+        "ci95": 0.244,
+        "median": 0.89,
+        "p95": 1.0,
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "inference_ms": {
+        "mean": 0.362,
+        "std": 0.062,
+        "ci95": 0.038,
+        "median": 0.358,
+        "p95": 0.442,
+        "p99": 0.469,
+        "max": 0.476
+      },
+      "step_latency_ms": {
+        "mean": 2.636,
+        "median": 2.282,
+        "p95": 30.404,
+        "p99": 50.395,
+        "max": 63.767
+      },
+      "planner_intervention": {
+        "mean": 1.0,
+        "std": 0.0,
+        "ci95": 0.0,
+        "median": 1.0,
+        "p95": 1.0,
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "memory_mb": 347.3
+    },
+    {
+      "nav_mode": "HYBRID",
+      "trials": 10,
+      "success_rate": {
+        "mean": 0.8,
+        "std": 0.422,
+        "ci95": 0.261,
+        "median": 1.0,
+        "p95": 1.0,
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "steps": {
+        "mean": 258.6,
+        "std": 129.228,
+        "ci95": 80.096,
+        "median": 277.0,
+        "p95": 420.0,
+        "p99": 420.0,
+        "max": 420.0
+      },
+      "collision_events": {
+        "mean": 4.8,
+        "std": 7.285,
+        "ci95": 4.515,
+        "median": 2.0,
+        "p95": 17.25,
+        "p99": 22.65,
+        "max": 24.0
+      },
+      "collision_severity_frames": {
+        "mean": 20.4,
+        "std": 36.139,
+        "ci95": 22.399,
+        "median": 7.5,
+        "p95": 81.2,
+        "p99": 111.44,
+        "max": 119.0
+      },
+      "path_length": {
+        "mean": 17.846,
+        "std": 10.611,
+        "ci95": 6.577,
+        "median": 16.945,
+        "p95": 33.782,
+        "p99": 39.471,
+        "max": 40.893
+      },
+      "sim_time_sec": {
+        "mean": 20.688,
+        "std": 10.338,
+        "ci95": 6.408,
+        "median": 22.16,
+        "p95": 33.6,
+        "p99": 33.6,
+        "max": 33.6
+      },
+      "replans": {
+        "mean": 13.0,
+        "std": 10.499,
+        "ci95": 6.507,
+        "median": 11.0,
+        "p95": 31.15,
+        "p99": 35.83,
+        "max": 37.0
+      },
+      "recoveries": {
+        "mean": 4.6,
+        "std": 7.427,
+        "ci95": 4.603,
+        "median": 2.5,
+        "p95": 17.7,
+        "p99": 22.74,
+        "max": 24.0
+      },
+      "recovery_success_rate": 0.714,
+      "path_efficiency": {
+        "mean": 0.646,
+        "std": 0.385,
+        "ci95": 0.239,
+        "median": 0.75,
+        "p95": 0.998,
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "inference_ms": {
+        "mean": 0.458,
+        "std": 0.127,
+        "ci95": 0.079,
+        "median": 0.451,
+        "p95": 0.663,
+        "p99": 0.671,
+        "max": 0.673
+      },
+      "step_latency_ms": {
+        "mean": 3.067,
+        "median": 2.408,
+        "p95": 32.333,
+        "p99": 54.59,
+        "max": 107.141
+      },
+      "planner_intervention": {
+        "mean": 0.685,
+        "std": 0.18,
+        "ci95": 0.111,
+        "median": 0.716,
+        "p95": 0.908,
+        "p99": 0.982,
+        "max": 1.0
+      },
+      "memory_mb": 347.3
+    },
+    {
+      "nav_mode": "OPTIMIZED_HYBRID",
+      "trials": 10,
+      "success_rate": {
+        "mean": 0.9,
+        "std": 0.316,
+        "ci95": 0.196,
+        "median": 1.0,
+        "p95": 1.0,
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "steps": {
+        "mean": 208.1,
+        "std": 130.177,
+        "ci95": 80.685,
+        "median": 170.5,
+        "p95": 395.7,
+        "p99": 415.14,
+        "max": 420.0
+      },
+      "collision_events": {
+        "mean": 0.3,
+        "std": 0.949,
+        "ci95": 0.588,
+        "median": 0.0,
+        "p95": 1.65,
+        "p99": 2.73,
+        "max": 3.0
+      },
+      "collision_severity_frames": {
+        "mean": 0.3,
+        "std": 0.949,
+        "ci95": 0.588,
+        "median": 0.0,
+        "p95": 1.65,
+        "p99": 2.73,
+        "max": 3.0
+      },
+      "path_length": {
+        "mean": 18.7,
+        "std": 12.26,
+        "ci95": 7.599,
+        "median": 14.119,
+        "p95": 39.712,
+        "p99": 41.441,
+        "max": 41.873
+      },
+      "sim_time_sec": {
+        "mean": 16.648,
+        "std": 10.414,
+        "ci95": 6.455,
+        "median": 13.64,
+        "p95": 31.656,
+        "p99": 33.211,
+        "max": 33.6
+      },
+      "replans": {
+        "mean": 4.4,
+        "std": 4.3,
+        "ci95": 2.665,
+        "median": 3.5,
+        "p95": 11.05,
+        "p99": 15.01,
+        "max": 16.0
+      },
+      "recoveries": {
+        "mean": 1.6,
+        "std": 4.377,
+        "ci95": 2.713,
+        "median": 0.0,
+        "p95": 8.15,
+        "p99": 12.83,
+        "max": 14.0
+      },
+      "recovery_success_rate": 0.667,
+      "path_efficiency": {
+        "mean": 0.751,
+        "std": 0.295,
+        "ci95": 0.183,
+        "median": 0.784,
+        "p95": 0.995,
+        "p99": 0.999,
+        "max": 1.0
+      },
+      "inference_ms": {
+        "mean": 0.432,
+        "std": 0.192,
+        "ci95": 0.119,
+        "median": 0.344,
+        "p95": 0.798,
+        "p99": 0.811,
+        "max": 0.814
+      },
+      "step_latency_ms": {
+        "mean": 2.634,
+        "median": 2.421,
+        "p95": 5.146,
+        "p99": 51.707,
+        "max": 89.093
+      },
+      "planner_intervention": {
+        "mean": 0.627,
+        "std": 0.114,
+        "ci95": 0.071,
+        "median": 0.602,
+        "p95": 0.803,
+        "p99": 0.861,
+        "max": 0.875
+      },
+      "memory_mb": 346.5
+    }
+  ],
+  "statistical_tests": {
+    "optimized_vs_hybrid_collisions": {
+      "t": -2.218,
+      "p": 0.0537489648689506
+    },
+    "optimized_vs_hybrid_replans": {
+      "t": -3.762,
+      "p": 0.0044731622527830455
+    },
+    "optimized_vs_dqn_success": {
+      "t": 1.5,
+      "p": 0.16785065605707505
+    }
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "unseen_seeds": [
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010
+  ],
+  "stress_tests": [
+    {
+      "maze_difficulty": "HARD",
+      "survival": "HARD",
+      "trials": 10,
+      "success_rate": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 0.0
+      },
+      "collision_events": {
+        "mean": 5.3,
+        "std": 14.682,
+        "ci95": 9.1,
+        "median": 0.5,
+        "p95": 27.2,
+        "p99": 43.04,
+        "max": 47.0
+      },
+      "collision_frames": {
+        "mean": 7.5,
+        "std": 19.968,
+        "ci95": 12.376,
+        "median": 0.5,
+        "p95": 38.35,
+        "p99": 58.87,
+        "max": 64.0
+      },
+      "replans": {
+        "mean": 15.4,
+        "std": 4.351,
+        "ci95": 2.697,
+        "median": 17.0,
+        "p95": 19.55,
+        "p99": 19.91,
+        "max": 20.0
+      },
+      "recoveries": {
+        "mean": 4.0,
+        "std": 4.667,
+        "ci95": 2.892,
+        "median": 3.0,
+        "p95": 11.05,
+        "p99": 15.01,
+        "max": 16.0
+      }
+    },
+    {
+      "maze_difficulty": "EXTREME",
+      "survival": "EXTREME",
+      "trials": 10,
+      "success_rate": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 0.0
+      },
+      "collision_events": {
+        "mean": 0.5,
+        "std": 0.707,
+        "ci95": 0.438,
+        "median": 0.0,
+        "p95": 1.55,
+        "p99": 1.91,
+        "max": 2.0
+      },
+      "collision_frames": {
+        "mean": 1.4,
+        "std": 2.066,
+        "ci95": 1.28,
+        "median": 0.0,
+        "p95": 4.55,
+        "p99": 4.91,
+        "max": 5.0
+      },
+      "replans": {
+        "mean": 14.8,
+        "std": 3.882,
+        "ci95": 2.406,
+        "median": 14.5,
+        "p95": 20.1,
+        "p99": 20.82,
+        "max": 21.0
+      },
+      "recoveries": {
+        "mean": 3.6,
+        "std": 3.134,
+        "ci95": 1.942,
+        "median": 3.5,
+        "p95": 8.65,
+        "p99": 9.73,
+        "max": 10.0
+      }
+    },
+    {
+      "maze_difficulty": "EXTREME",
+      "survival": "NIGHTMARE",
+      "trials": 10,
+      "success_rate": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 0.0
+      },
+      "collision_events": {
+        "mean": 0.5,
+        "std": 0.85,
+        "ci95": 0.527,
+        "median": 0.0,
+        "p95": 2.0,
+        "p99": 2.0,
+        "max": 2.0
+      },
+      "collision_frames": {
+        "mean": 1.2,
+        "std": 2.3,
+        "ci95": 1.425,
+        "median": 0.0,
+        "p95": 5.55,
+        "p99": 5.91,
+        "max": 6.0
+      },
+      "replans": {
+        "mean": 17.9,
+        "std": 3.725,
+        "ci95": 2.309,
+        "median": 18.0,
+        "p95": 22.55,
+        "p99": 22.91,
+        "max": 23.0
+      },
+      "recoveries": {
+        "mean": 3.0,
+        "std": 3.266,
+        "ci95": 2.024,
+        "median": 2.0,
+        "p95": 8.65,
+        "p99": 9.73,
+        "max": 10.0
+      }
+    }
+  ]
+}
